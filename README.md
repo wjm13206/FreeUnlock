@@ -18,8 +18,8 @@
 ## 支持的 Android 版本
 不明确，具体情况请自行测试 (也许所有支持每72小时必须使用密码解锁屏幕的安卓都支持?)
 已确认功能有效的设备：
-- Redmi K30 5G Picasso（Project Infinity X v3.5 | Android 16 Baklava | 由 ManukaTM 提供的非官方构建）
-- Realme GT8 RMX6699（realme ui 7.0 16.0.2.473 | Android 16 Baklava | 国行官方系统）
+- moto edge 30 neo（Lineageos | Android 17 | 自己改的7.2内核）
+- Realme Neo 7 Turbo（Coloros 17  | Android 17 | 官方系统）
 
 ## 实现机制
 模块通过 Modern Xposed API 的拦截器链，拦截 `LockSettingsStrongAuth.rescheduleStrongAuthTimeoutAlarm`，阻止系统设置强认证计时器。没有计时器就不会触发每 72 小时的密码强认证。
